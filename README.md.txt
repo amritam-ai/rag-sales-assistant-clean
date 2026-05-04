@@ -1,8 +1,12 @@
+
 # Sales Intelligence Assistant (RAG System)
 
 ## Overview
 
 This project is a Retrieval-Augmented Generation (RAG) system that allows users to ask business questions about sales data and receive data-grounded insights.
+
+Live Demo Link 
+https://rag-sales-assistant.streamlit.app/
 
 ## Problem
 
