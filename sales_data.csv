@@ -1,0 +1,201 @@
+date,region,product,campaign_name,campaign_cost,revenue,customer_id,customer_type,customer_segment,feedback
+2024-04-29,East,Product A,Summer Sale,5000,21025,CUST8697,new,50+,Average experience
+2024-04-17,North,Product C,Summer Sale,5000,15852,CUST7243,returning,35-50,Average experience
+2024-02-14,East,Product B,Discount Blast,8000,4488,CUST7513,returning,18-25,Too expensive
+2024-03-14,West,Product C,Email Promo,3000,28839,CUST2143,returning,25-34,Average experience
+2024-04-26,South,Product B,Summer Sale,5000,8464,CUST3156,returning,50+,Loved the product
+2024-02-10,South,Product A,Discount Blast,8000,7921,CUST9949,new,50+,Poor service
+2024-04-25,South,Product C,Discount Blast,8000,10500,CUST4085,returning,35-50,Average experience
+2024-02-25,West,Product B,Discount Blast,8000,7439,CUST8743,returning,50+,Poor service
+2024-03-19,East,Product C,Email Promo,3000,10641,CUST8112,returning,25-34,Too expensive
+2024-03-24,West,Product C,Discount Blast,8000,9626,CUST3347,new,35-50,Too expensive
+2024-02-25,South,Product C,Email Promo,3000,8469,CUST5501,new,25-34,Too expensive
+2024-03-10,West,Product C,Email Promo,3000,24857,CUST6820,new,18-25,Poor service
+2024-04-04,North,Product C,Email Promo,3000,15178,CUST8677,returning,18-25,Loved the product
+2024-04-09,South,Product C,Email Promo,3000,9742,CUST8187,new,50+,Poor service
+2024-02-18,South,Product C,Discount Blast,8000,10314,CUST3036,new,18-25,Poor service
+2024-03-16,East,Product C,Discount Blast,8000,10944,CUST5911,returning,25-34,Loved the product
+2024-01-28,South,Product C,Discount Blast,8000,4621,CUST9664,new,18-25,Loved the product
+2024-04-04,South,Product A,Summer Sale,5000,9253,CUST4042,new,35-50,Loved the product
+2024-03-12,North,Product B,Discount Blast,8000,15528,CUST1680,returning,18-25,Average experience
+2024-04-07,North,Product A,Summer Sale,5000,28717,CUST3165,new,18-25,Too expensive
+2024-03-12,North,Product B,Email Promo,3000,9221,CUST2405,returning,50+,Average experience
+2024-02-08,South,Product C,Discount Blast,8000,7056,CUST4988,new,25-34,Average experience
+2024-01-27,East,Product B,Discount Blast,8000,7481,CUST5890,new,18-25,Poor service
+2024-01-14,East,Product B,Summer Sale,5000,11883,CUST6539,returning,25-34,Great pricing
+2024-01-13,South,Product A,Email Promo,3000,8075,CUST8181,returning,25-34,Poor service
+2024-04-28,South,Product A,Summer Sale,5000,8729,CUST8979,returning,25-34,Too expensive
+2024-03-10,West,Product B,Discount Blast,8000,14355,CUST7519,new,25-34,Average experience
+2024-02-02,South,Product A,Discount Blast,8000,7945,CUST4639,returning,18-25,Average experience
+2024-02-29,South,Product A,Email Promo,3000,11408,CUST8396,new,50+,Great pricing
+2024-04-09,North,Product B,Summer Sale,5000,10900,CUST9983,returning,35-50,Great pricing
+2024-03-01,North,Product B,Email Promo,3000,6806,CUST5644,returning,50+,Loved the product
+2024-01-21,East,Product B,Email Promo,3000,12389,CUST1910,new,18-25,Loved the product
+2024-04-12,East,Product B,Discount Blast,8000,9250,CUST1757,returning,18-25,Too expensive
+2024-02-24,North,Product B,Discount Blast,8000,6736,CUST9292,new,35-50,Too expensive
+2024-03-05,West,Product C,Summer Sale,5000,30158,CUST1603,new,50+,Loved the product
+2024-01-30,South,Product C,Email Promo,3000,5509,CUST4137,new,18-25,Poor service
+2024-02-27,West,Product C,Discount Blast,8000,11213,CUST3947,returning,25-34,Average experience
+2024-01-26,East,Product C,Discount Blast,8000,8927,CUST8082,returning,50+,Too expensive
+2024-04-29,West,Product A,Email Promo,3000,12577,CUST6800,new,35-50,Poor service
+2024-03-06,East,Product B,Discount Blast,8000,15032,CUST6531,returning,50+,Average experience
+2024-02-08,East,Product B,Email Promo,3000,7509,CUST1515,returning,25-34,Too expensive
+2024-01-19,East,Product A,Email Promo,3000,20779,CUST2469,new,35-50,Poor service
+2024-03-14,South,Product B,Email Promo,3000,11487,CUST9249,returning,35-50,Great pricing
+2024-03-27,South,Product B,Summer Sale,5000,9264,CUST1308,new,50+,Too expensive
+2024-04-03,North,Product A,Email Promo,3000,6223,CUST6960,new,35-50,Average experience
+2024-02-29,South,Product A,Email Promo,3000,5160,CUST4219,returning,35-50,Average experience
+2024-02-04,South,Product C,Email Promo,3000,14525,CUST7431,returning,35-50,Loved the product
+2024-04-29,West,Product B,Discount Blast,8000,16262,CUST9633,new,50+,Average experience
+2024-03-11,East,Product C,Discount Blast,8000,10236,CUST1684,returning,35-50,Average experience
+2024-01-25,East,Product B,Summer Sale,5000,16003,CUST3691,returning,18-25,Loved the product
+2024-01-07,South,Product B,Summer Sale,5000,18929,CUST8257,returning,50+,Great pricing
+2024-03-01,South,Product C,Summer Sale,5000,11229,CUST9898,returning,50+,Loved the product
+2024-01-29,North,Product B,Discount Blast,8000,9602,CUST7656,new,18-25,Average experience
+2024-02-06,East,Product B,Summer Sale,5000,16039,CUST3792,new,50+,Too expensive
+2024-02-27,North,Product C,Summer Sale,5000,21103,CUST7100,returning,50+,Too expensive
+2024-02-04,West,Product C,Summer Sale,5000,36092,CUST1443,new,50+,Too expensive
+2024-03-17,South,Product A,Email Promo,3000,14555,CUST3354,new,25-34,Average experience
+2024-03-25,North,Product B,Summer Sale,5000,9175,CUST9150,returning,50+,Too expensive
+2024-01-01,East,Product B,Summer Sale,5000,10834,CUST7867,returning,18-25,Too expensive
+2024-02-02,West,Product C,Discount Blast,8000,9126,CUST5172,returning,25-34,Average experience
+2024-02-08,East,Product A,Summer Sale,5000,22770,CUST2882,returning,35-50,Great pricing
+2024-02-17,North,Product C,Summer Sale,5000,24741,CUST2502,returning,18-25,Too expensive
+2024-01-20,East,Product A,Email Promo,3000,7437,CUST6583,new,35-50,Too expensive
+2024-03-23,East,Product A,Summer Sale,5000,8956,CUST6778,new,35-50,Great pricing
+2024-04-30,North,Product A,Summer Sale,5000,23275,CUST2785,returning,18-25,Great pricing
+2024-04-16,South,Product A,Discount Blast,8000,6628,CUST2511,new,35-50,Poor service
+2024-02-26,East,Product A,Summer Sale,5000,10219,CUST2515,returning,25-34,Poor service
+2024-04-12,West,Product B,Discount Blast,8000,8790,CUST6131,returning,35-50,Average experience
+2024-03-18,North,Product B,Discount Blast,8000,4912,CUST3407,new,18-25,Loved the product
+2024-03-28,West,Product C,Summer Sale,5000,19727,CUST7014,new,18-25,Poor service
+2024-04-26,West,Product B,Email Promo,3000,12775,CUST4833,new,18-25,Great pricing
+2024-01-26,West,Product A,Summer Sale,5000,33196,CUST2376,new,50+,Loved the product
+2024-01-02,East,Product A,Discount Blast,8000,12945,CUST1261,returning,35-50,Too expensive
+2024-02-10,South,Product C,Discount Blast,8000,8905,CUST8495,new,25-34,Poor service
+2024-03-29,East,Product B,Email Promo,3000,11779,CUST5033,new,50+,Great pricing
+2024-03-30,North,Product C,Discount Blast,8000,14167,CUST9589,new,18-25,Too expensive
+2024-03-02,North,Product A,Summer Sale,5000,12021,CUST3600,new,18-25,Loved the product
+2024-04-23,North,Product A,Email Promo,3000,12058,CUST3292,returning,50+,Average experience
+2024-03-03,West,Product C,Summer Sale,5000,39801,CUST6039,new,25-34,Poor service
+2024-02-09,East,Product A,Discount Blast,8000,7193,CUST3260,new,35-50,Poor service
+2024-01-29,North,Product C,Email Promo,3000,12797,CUST8984,returning,18-25,Great pricing
+2024-03-17,West,Product C,Discount Blast,8000,7386,CUST3431,returning,18-25,Too expensive
+2024-04-09,North,Product A,Summer Sale,5000,14253,CUST3305,new,18-25,Great pricing
+2024-01-20,North,Product A,Summer Sale,5000,9031,CUST4592,returning,50+,Average experience
+2024-02-04,West,Product A,Email Promo,3000,22859,CUST6376,new,35-50,Too expensive
+2024-01-01,South,Product A,Summer Sale,5000,11078,CUST1294,new,18-25,Poor service
+2024-01-28,North,Product C,Summer Sale,5000,18133,CUST4192,new,25-34,Loved the product
+2024-03-06,West,Product B,Discount Blast,8000,16216,CUST7931,new,50+,Poor service
+2024-02-25,East,Product A,Discount Blast,8000,6816,CUST2074,new,25-34,Loved the product
+2024-04-05,East,Product B,Summer Sale,5000,7894,CUST8438,new,25-34,Loved the product
+2024-01-23,East,Product C,Discount Blast,8000,13130,CUST4961,new,50+,Great pricing
+2024-01-01,West,Product C,Summer Sale,5000,38161,CUST6196,returning,35-50,Great pricing
+2024-01-08,West,Product A,Email Promo,3000,18951,CUST2297,returning,35-50,Too expensive
+2024-03-09,East,Product A,Summer Sale,5000,20395,CUST7249,returning,25-34,Great pricing
+2024-04-08,North,Product C,Email Promo,3000,6140,CUST3048,returning,25-34,Poor service
+2024-04-12,East,Product A,Summer Sale,5000,29217,CUST3187,new,35-50,Too expensive
+2024-02-13,West,Product C,Discount Blast,8000,15908,CUST6671,returning,35-50,Great pricing
+2024-03-09,West,Product B,Email Promo,3000,12852,CUST9105,new,18-25,Poor service
+2024-03-21,West,Product B,Summer Sale,5000,20361,CUST6280,returning,50+,Average experience
+2024-04-19,North,Product C,Discount Blast,8000,4476,CUST3133,new,50+,Poor service
+2024-04-24,South,Product B,Summer Sale,5000,7977,CUST9076,new,35-50,Poor service
+2024-03-21,South,Product B,Email Promo,3000,11916,CUST9681,new,25-34,Great pricing
+2024-01-01,West,Product A,Discount Blast,8000,18543,CUST8862,returning,25-34,Average experience
+2024-04-27,South,Product B,Email Promo,3000,7448,CUST3959,new,25-34,Poor service
+2024-04-28,North,Product B,Summer Sale,5000,8904,CUST6702,returning,35-50,Loved the product
+2024-04-29,South,Product A,Discount Blast,8000,7603,CUST8674,new,50+,Average experience
+2024-04-14,East,Product A,Summer Sale,5000,17869,CUST9321,new,25-34,Loved the product
+2024-04-03,South,Product C,Discount Blast,8000,8813,CUST4531,returning,18-25,Too expensive
+2024-03-16,South,Product B,Email Promo,3000,9065,CUST3305,returning,25-34,Loved the product
+2024-04-27,South,Product B,Discount Blast,8000,7991,CUST4477,returning,18-25,Great pricing
+2024-03-31,North,Product C,Summer Sale,5000,9744,CUST4388,returning,18-25,Great pricing
+2024-03-25,South,Product C,Summer Sale,5000,9689,CUST9763,new,50+,Average experience
+2024-01-25,East,Product C,Email Promo,3000,18045,CUST2865,returning,50+,Great pricing
+2024-01-19,South,Product C,Summer Sale,5000,6217,CUST5487,returning,35-50,Too expensive
+2024-03-06,West,Product A,Summer Sale,5000,35452,CUST2853,new,50+,Great pricing
+2024-03-12,North,Product C,Discount Blast,8000,10669,CUST4875,returning,18-25,Poor service
+2024-03-22,West,Product B,Summer Sale,5000,41155,CUST2725,new,25-34,Poor service
+2024-03-02,South,Product A,Summer Sale,5000,10789,CUST8221,new,18-25,Loved the product
+2024-01-25,South,Product B,Discount Blast,8000,4508,CUST6814,new,35-50,Loved the product
+2024-01-13,West,Product B,Email Promo,3000,8964,CUST5271,new,35-50,Too expensive
+2024-04-08,North,Product A,Summer Sale,5000,8922,CUST9450,new,25-34,Average experience
+2024-03-03,West,Product A,Discount Blast,8000,12726,CUST7333,new,35-50,Loved the product
+2024-01-24,North,Product A,Discount Blast,8000,15173,CUST9369,new,25-34,Loved the product
+2024-03-05,West,Product A,Email Promo,3000,21221,CUST5916,new,18-25,Loved the product
+2024-01-28,South,Product C,Discount Blast,8000,9346,CUST4143,returning,18-25,Average experience
+2024-02-24,West,Product B,Summer Sale,5000,32907,CUST5102,new,35-50,Great pricing
+2024-04-04,West,Product A,Email Promo,3000,27986,CUST5431,new,35-50,Too expensive
+2024-04-30,North,Product C,Summer Sale,5000,22482,CUST4706,new,50+,Great pricing
+2024-01-20,North,Product C,Summer Sale,5000,25713,CUST5550,returning,25-34,Average experience
+2024-04-15,North,Product A,Summer Sale,5000,20740,CUST2539,new,25-34,Average experience
+2024-03-29,East,Product A,Summer Sale,5000,13729,CUST7337,new,18-25,Poor service
+2024-02-12,West,Product A,Email Promo,3000,12318,CUST1141,returning,25-34,Great pricing
+2024-04-12,East,Product B,Email Promo,3000,19251,CUST1310,new,50+,Loved the product
+2024-01-23,West,Product C,Discount Blast,8000,16176,CUST8731,new,18-25,Too expensive
+2024-03-07,South,Product A,Summer Sale,5000,8749,CUST9214,returning,25-34,Average experience
+2024-01-11,North,Product C,Summer Sale,5000,28435,CUST2102,new,25-34,Average experience
+2024-02-19,East,Product A,Discount Blast,8000,10238,CUST8105,returning,25-34,Loved the product
+2024-04-07,West,Product C,Email Promo,3000,22245,CUST4429,returning,50+,Average experience
+2024-03-21,South,Product C,Summer Sale,5000,14259,CUST9065,new,35-50,Great pricing
+2024-01-24,East,Product A,Email Promo,3000,16485,CUST8270,returning,25-34,Average experience
+2024-01-29,North,Product A,Email Promo,3000,19746,CUST6042,new,18-25,Average experience
+2024-02-09,North,Product B,Email Promo,3000,6758,CUST8614,returning,18-25,Too expensive
+2024-03-28,East,Product A,Email Promo,3000,20604,CUST8549,returning,35-50,Loved the product
+2024-04-29,East,Product B,Summer Sale,5000,26191,CUST1163,returning,18-25,Too expensive
+2024-01-16,East,Product A,Summer Sale,5000,17442,CUST3111,new,50+,Poor service
+2024-04-21,West,Product C,Summer Sale,5000,23994,CUST4217,returning,50+,Great pricing
+2024-02-25,East,Product C,Summer Sale,5000,10393,CUST5229,new,18-25,Poor service
+2024-03-11,South,Product A,Summer Sale,5000,12523,CUST4614,returning,25-34,Great pricing
+2024-02-26,South,Product B,Email Promo,3000,10297,CUST7782,returning,50+,Too expensive
+2024-02-10,East,Product B,Email Promo,3000,14138,CUST3484,new,25-34,Too expensive
+2024-02-23,North,Product C,Discount Blast,8000,10959,CUST1391,new,18-25,Loved the product
+2024-04-12,South,Product C,Discount Blast,8000,4469,CUST8099,returning,50+,Great pricing
+2024-02-20,North,Product C,Discount Blast,8000,4044,CUST1664,new,25-34,Poor service
+2024-04-26,West,Product C,Discount Blast,8000,14941,CUST8764,returning,35-50,Great pricing
+2024-04-23,West,Product B,Summer Sale,5000,31800,CUST4332,returning,25-34,Loved the product
+2024-01-08,West,Product A,Email Promo,3000,21552,CUST3542,returning,50+,Loved the product
+2024-01-30,North,Product A,Email Promo,3000,9205,CUST4032,returning,50+,Average experience
+2024-04-10,West,Product C,Email Promo,3000,13676,CUST8436,returning,18-25,Great pricing
+2024-02-08,North,Product A,Discount Blast,8000,15310,CUST2104,returning,18-25,Great pricing
+2024-03-11,East,Product A,Email Promo,3000,19335,CUST3829,returning,25-34,Loved the product
+2024-04-29,East,Product C,Discount Blast,8000,5120,CUST1369,returning,25-34,Poor service
+2024-04-14,East,Product A,Email Promo,3000,5667,CUST1909,new,18-25,Loved the product
+2024-02-05,West,Product B,Summer Sale,5000,32092,CUST4794,returning,18-25,Average experience
+2024-02-12,East,Product A,Discount Blast,8000,6744,CUST6492,new,18-25,Loved the product
+2024-01-22,South,Product C,Summer Sale,5000,17689,CUST4370,returning,25-34,Loved the product
+2024-02-01,North,Product B,Discount Blast,8000,9316,CUST8796,new,50+,Loved the product
+2024-03-15,West,Product A,Discount Blast,8000,16055,CUST9746,new,50+,Great pricing
+2024-02-25,South,Product A,Summer Sale,5000,18697,CUST3581,new,35-50,Great pricing
+2024-01-03,West,Product C,Email Promo,3000,19705,CUST8824,new,35-50,Great pricing
+2024-01-02,South,Product B,Email Promo,3000,11376,CUST7359,new,25-34,Average experience
+2024-03-27,West,Product A,Email Promo,3000,27944,CUST2790,new,18-25,Poor service
+2024-01-21,West,Product A,Summer Sale,5000,40977,CUST9702,returning,35-50,Great pricing
+2024-01-21,South,Product A,Summer Sale,5000,20990,CUST4976,new,50+,Great pricing
+2024-01-15,West,Product B,Summer Sale,5000,34897,CUST4325,new,18-25,Great pricing
+2024-01-24,West,Product C,Discount Blast,8000,14129,CUST3144,new,35-50,Average experience
+2024-04-06,East,Product C,Discount Blast,8000,14048,CUST3532,returning,35-50,Too expensive
+2024-02-12,North,Product B,Email Promo,3000,10813,CUST9083,returning,25-34,Loved the product
+2024-03-08,South,Product A,Summer Sale,5000,13687,CUST5988,returning,50+,Too expensive
+2024-03-24,South,Product B,Email Promo,3000,13163,CUST6969,returning,18-25,Great pricing
+2024-01-06,North,Product C,Discount Blast,8000,10878,CUST1679,returning,25-34,Average experience
+2024-04-30,North,Product A,Email Promo,3000,20681,CUST7689,returning,50+,Loved the product
+2024-04-23,South,Product B,Summer Sale,5000,13665,CUST7649,new,35-50,Poor service
+2024-04-20,South,Product A,Discount Blast,8000,6295,CUST2483,returning,25-34,Loved the product
+2024-04-12,West,Product A,Summer Sale,5000,16354,CUST9476,returning,25-34,Loved the product
+2024-02-20,East,Product A,Discount Blast,8000,5287,CUST1487,returning,35-50,Poor service
+2024-01-10,East,Product A,Email Promo,3000,18206,CUST1470,returning,25-34,Loved the product
+2024-04-07,West,Product B,Discount Blast,8000,9779,CUST1323,new,35-50,Too expensive
+2024-04-05,South,Product B,Summer Sale,5000,7789,CUST1548,returning,18-25,Great pricing
+2024-04-15,North,Product B,Email Promo,3000,13923,CUST2374,new,35-50,Too expensive
+2024-04-20,North,Product C,Discount Blast,8000,10958,CUST5737,new,25-34,Great pricing
+2024-01-09,West,Product A,Discount Blast,8000,6783,CUST5136,new,35-50,Loved the product
+2024-04-19,West,Product A,Discount Blast,8000,10164,CUST7176,new,35-50,Loved the product
+2024-02-13,South,Product A,Summer Sale,5000,12383,CUST9109,returning,18-25,Great pricing
+2024-04-17,North,Product A,Email Promo,3000,12890,CUST7076,returning,35-50,Average experience
+2024-04-06,North,Product C,Email Promo,3000,21189,CUST6049,new,25-34,Loved the product
+2024-04-29,North,Product B,Discount Blast,8000,10647,CUST5758,new,18-25,Poor service
+2024-02-20,South,Product B,Discount Blast,8000,4598,CUST3031,new,25-34,Loved the product
+2024-03-10,East,Product C,Email Promo,3000,20762,CUST4249,new,50+,Poor service
+2024-03-27,East,Product C,Discount Blast,8000,11315,CUST5874,returning,35-50,Loved the product
+2024-03-26,West,Product C,Email Promo,3000,18578,CUST5467,returning,50+,Poor service

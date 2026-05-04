@@ -1,0 +1,1600 @@
+Date: 2024-04-29.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 21025.
+    Customer: new in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-04-17.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 15852.
+    Customer: returning in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-02-14.
+    Region: East.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4488.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-03-14.
+    Region: West.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 28839.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-04-26.
+    Region: South.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 8464.
+    Customer: returning in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-02-10.
+    Region: South.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7921.
+    Customer: new in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-04-25.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10500.
+    Customer: returning in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-02-25.
+    Region: West.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7439.
+    Customer: returning in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-03-19.
+    Region: East.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 10641.
+    Customer: returning in segment 25-34.
+    Feedback: Too expensive.
+
+Date: 2024-03-24.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9626.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-02-25.
+    Region: South.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 8469.
+    Customer: new in segment 25-34.
+    Feedback: Too expensive.
+
+Date: 2024-03-10.
+    Region: West.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 24857.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-04-04.
+    Region: North.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 15178.
+    Customer: returning in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-04-09.
+    Region: South.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 9742.
+    Customer: new in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-02-18.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10314.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-03-16.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10944.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-01-28.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4621.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-04-04.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 9253.
+    Customer: new in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-03-12.
+    Region: North.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 15528.
+    Customer: returning in segment 18-25.
+    Feedback: Average experience.
+
+Date: 2024-04-07.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 28717.
+    Customer: new in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-03-12.
+    Region: North.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 9221.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-02-08.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7056.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-01-27.
+    Region: East.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7481.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-01-14.
+    Region: East.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 11883.
+    Customer: returning in segment 25-34.
+    Feedback: Great pricing.
+
+Date: 2024-01-13.
+    Region: South.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 8075.
+    Customer: returning in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-04-28.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 8729.
+    Customer: returning in segment 25-34.
+    Feedback: Too expensive.
+
+Date: 2024-03-10.
+    Region: West.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 14355.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-02-02.
+    Region: South.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7945.
+    Customer: returning in segment 18-25.
+    Feedback: Average experience.
+
+Date: 2024-02-29.
+    Region: South.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 11408.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-04-09.
+    Region: North.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 10900.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-03-01.
+    Region: North.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 6806.
+    Customer: returning in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-01-21.
+    Region: East.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12389.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-04-12.
+    Region: East.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9250.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-02-24.
+    Region: North.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 6736.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-03-05.
+    Region: West.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 30158.
+    Customer: new in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-01-30.
+    Region: South.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 5509.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-02-27.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 11213.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-01-26.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 8927.
+    Customer: returning in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-04-29.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12577.
+    Customer: new in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-03-06.
+    Region: East.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 15032.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-02-08.
+    Region: East.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 7509.
+    Customer: returning in segment 25-34.
+    Feedback: Too expensive.
+
+Date: 2024-01-19.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 20779.
+    Customer: new in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-03-14.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 11487.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-03-27.
+    Region: South.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 9264.
+    Customer: new in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-04-03.
+    Region: North.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 6223.
+    Customer: new in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-02-29.
+    Region: South.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 5160.
+    Customer: returning in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-02-04.
+    Region: South.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 14525.
+    Customer: returning in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-04-29.
+    Region: West.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 16262.
+    Customer: new in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-03-11.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10236.
+    Customer: returning in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-01-25.
+    Region: East.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 16003.
+    Customer: returning in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-01-07.
+    Region: South.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 18929.
+    Customer: returning in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-03-01.
+    Region: South.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 11229.
+    Customer: returning in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-01-29.
+    Region: North.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9602.
+    Customer: new in segment 18-25.
+    Feedback: Average experience.
+
+Date: 2024-02-06.
+    Region: East.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 16039.
+    Customer: new in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-02-27.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 21103.
+    Customer: returning in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-02-04.
+    Region: West.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 36092.
+    Customer: new in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-03-17.
+    Region: South.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 14555.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-03-25.
+    Region: North.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 9175.
+    Customer: returning in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-01-01.
+    Region: East.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 10834.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-02-02.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9126.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-02-08.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 22770.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-02-17.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 24741.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-01-20.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 7437.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-03-23.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 8956.
+    Customer: new in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-04-30.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 23275.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-04-16.
+    Region: South.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 6628.
+    Customer: new in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-02-26.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 10219.
+    Customer: returning in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-04-12.
+    Region: West.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 8790.
+    Customer: returning in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-03-18.
+    Region: North.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4912.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-03-28.
+    Region: West.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 19727.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-04-26.
+    Region: West.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12775.
+    Customer: new in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-01-26.
+    Region: West.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 33196.
+    Customer: new in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-01-02.
+    Region: East.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 12945.
+    Customer: returning in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-02-10.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 8905.
+    Customer: new in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-03-29.
+    Region: East.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 11779.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-03-30.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 14167.
+    Customer: new in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-03-02.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 12021.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-04-23.
+    Region: North.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12058.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-03-03.
+    Region: West.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 39801.
+    Customer: new in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-02-09.
+    Region: East.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7193.
+    Customer: new in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-01-29.
+    Region: North.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12797.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-03-17.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7386.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-04-09.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 14253.
+    Customer: new in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-01-20.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 9031.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-02-04.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 22859.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-01-01.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 11078.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-01-28.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 18133.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-03-06.
+    Region: West.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 16216.
+    Customer: new in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-02-25.
+    Region: East.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 6816.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-05.
+    Region: East.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 7894.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-01-23.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 13130.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-01-01.
+    Region: West.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 38161.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-01-08.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 18951.
+    Customer: returning in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-03-09.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 20395.
+    Customer: returning in segment 25-34.
+    Feedback: Great pricing.
+
+Date: 2024-04-08.
+    Region: North.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 6140.
+    Customer: returning in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-04-12.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 29217.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-02-13.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 15908.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-03-09.
+    Region: West.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12852.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-03-21.
+    Region: West.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 20361.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-04-19.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4476.
+    Customer: new in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-04-24.
+    Region: South.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 7977.
+    Customer: new in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-03-21.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 11916.
+    Customer: new in segment 25-34.
+    Feedback: Great pricing.
+
+Date: 2024-01-01.
+    Region: West.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 18543.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-04-27.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 7448.
+    Customer: new in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-04-28.
+    Region: North.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 8904.
+    Customer: returning in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-04-29.
+    Region: South.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7603.
+    Customer: new in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-04-14.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 17869.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-03.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 8813.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-03-16.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 9065.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-27.
+    Region: South.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 7991.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-03-31.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 9744.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-03-25.
+    Region: South.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 9689.
+    Customer: new in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-01-25.
+    Region: East.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 18045.
+    Customer: returning in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-01-19.
+    Region: South.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 6217.
+    Customer: returning in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-03-06.
+    Region: West.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 35452.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-03-12.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10669.
+    Customer: returning in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-03-22.
+    Region: West.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 41155.
+    Customer: new in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-03-02.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 10789.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-01-25.
+    Region: South.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4508.
+    Customer: new in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-01-13.
+    Region: West.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 8964.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-04-08.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 8922.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-03-03.
+    Region: West.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 12726.
+    Customer: new in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-01-24.
+    Region: North.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 15173.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-03-05.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 21221.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-01-28.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9346.
+    Customer: returning in segment 18-25.
+    Feedback: Average experience.
+
+Date: 2024-02-24.
+    Region: West.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 32907.
+    Customer: new in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-04-04.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 27986.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-04-30.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 22482.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-01-20.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 25713.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-04-15.
+    Region: North.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 20740.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-03-29.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 13729.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-02-12.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12318.
+    Customer: returning in segment 25-34.
+    Feedback: Great pricing.
+
+Date: 2024-04-12.
+    Region: East.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 19251.
+    Customer: new in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-01-23.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 16176.
+    Customer: new in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-03-07.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 8749.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-01-11.
+    Region: North.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 28435.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-02-19.
+    Region: East.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10238.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-07.
+    Region: West.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 22245.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-03-21.
+    Region: South.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 14259.
+    Customer: new in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-01-24.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 16485.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-01-29.
+    Region: North.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 19746.
+    Customer: new in segment 18-25.
+    Feedback: Average experience.
+
+Date: 2024-02-09.
+    Region: North.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 6758.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-03-28.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 20604.
+    Customer: returning in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-04-29.
+    Region: East.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 26191.
+    Customer: returning in segment 18-25.
+    Feedback: Too expensive.
+
+Date: 2024-01-16.
+    Region: East.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 17442.
+    Customer: new in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-04-21.
+    Region: West.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 23994.
+    Customer: returning in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-02-25.
+    Region: East.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 10393.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-03-11.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 12523.
+    Customer: returning in segment 25-34.
+    Feedback: Great pricing.
+
+Date: 2024-02-26.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 10297.
+    Customer: returning in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-02-10.
+    Region: East.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 14138.
+    Customer: new in segment 25-34.
+    Feedback: Too expensive.
+
+Date: 2024-02-23.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10959.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-04-12.
+    Region: South.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4469.
+    Customer: returning in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-02-20.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4044.
+    Customer: new in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-04-26.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 14941.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-04-23.
+    Region: West.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 31800.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-01-08.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 21552.
+    Customer: returning in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-01-30.
+    Region: North.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 9205.
+    Customer: returning in segment 50+.
+    Feedback: Average experience.
+
+Date: 2024-04-10.
+    Region: West.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 13676.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-02-08.
+    Region: North.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 15310.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-03-11.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 19335.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-29.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 5120.
+    Customer: returning in segment 25-34.
+    Feedback: Poor service.
+
+Date: 2024-04-14.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 5667.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-02-05.
+    Region: West.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 32092.
+    Customer: returning in segment 18-25.
+    Feedback: Average experience.
+
+Date: 2024-02-12.
+    Region: East.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 6744.
+    Customer: new in segment 18-25.
+    Feedback: Loved the product.
+
+Date: 2024-01-22.
+    Region: South.
+    Product: Product C.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 17689.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-02-01.
+    Region: North.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9316.
+    Customer: new in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-03-15.
+    Region: West.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 16055.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-02-25.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 18697.
+    Customer: new in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-01-03.
+    Region: West.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 19705.
+    Customer: new in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-01-02.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 11376.
+    Customer: new in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-03-27.
+    Region: West.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 27944.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-01-21.
+    Region: West.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 40977.
+    Customer: returning in segment 35-50.
+    Feedback: Great pricing.
+
+Date: 2024-01-21.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 20990.
+    Customer: new in segment 50+.
+    Feedback: Great pricing.
+
+Date: 2024-01-15.
+    Region: West.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 34897.
+    Customer: new in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-01-24.
+    Region: West.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 14129.
+    Customer: new in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-04-06.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 14048.
+    Customer: returning in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-02-12.
+    Region: North.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 10813.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-03-08.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 13687.
+    Customer: returning in segment 50+.
+    Feedback: Too expensive.
+
+Date: 2024-03-24.
+    Region: South.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 13163.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-01-06.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10878.
+    Customer: returning in segment 25-34.
+    Feedback: Average experience.
+
+Date: 2024-04-30.
+    Region: North.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 20681.
+    Customer: returning in segment 50+.
+    Feedback: Loved the product.
+
+Date: 2024-04-23.
+    Region: South.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 13665.
+    Customer: new in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-04-20.
+    Region: South.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 6295.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-12.
+    Region: West.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 16354.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-02-20.
+    Region: East.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 5287.
+    Customer: returning in segment 35-50.
+    Feedback: Poor service.
+
+Date: 2024-01-10.
+    Region: East.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 18206.
+    Customer: returning in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-07.
+    Region: West.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 9779.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-04-05.
+    Region: South.
+    Product: Product B.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 7789.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-04-15.
+    Region: North.
+    Product: Product B.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 13923.
+    Customer: new in segment 35-50.
+    Feedback: Too expensive.
+
+Date: 2024-04-20.
+    Region: North.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10958.
+    Customer: new in segment 25-34.
+    Feedback: Great pricing.
+
+Date: 2024-01-09.
+    Region: West.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 6783.
+    Customer: new in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-04-19.
+    Region: West.
+    Product: Product A.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10164.
+    Customer: new in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-02-13.
+    Region: South.
+    Product: Product A.
+    Campaign: Summer Sale with cost 5000.
+    Revenue: 12383.
+    Customer: returning in segment 18-25.
+    Feedback: Great pricing.
+
+Date: 2024-04-17.
+    Region: North.
+    Product: Product A.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 12890.
+    Customer: returning in segment 35-50.
+    Feedback: Average experience.
+
+Date: 2024-04-06.
+    Region: North.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 21189.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-04-29.
+    Region: North.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 10647.
+    Customer: new in segment 18-25.
+    Feedback: Poor service.
+
+Date: 2024-02-20.
+    Region: South.
+    Product: Product B.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 4598.
+    Customer: new in segment 25-34.
+    Feedback: Loved the product.
+
+Date: 2024-03-10.
+    Region: East.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 20762.
+    Customer: new in segment 50+.
+    Feedback: Poor service.
+
+Date: 2024-03-27.
+    Region: East.
+    Product: Product C.
+    Campaign: Discount Blast with cost 8000.
+    Revenue: 11315.
+    Customer: returning in segment 35-50.
+    Feedback: Loved the product.
+
+Date: 2024-03-26.
+    Region: West.
+    Product: Product C.
+    Campaign: Email Promo with cost 3000.
+    Revenue: 18578.
+    Customer: returning in segment 50+.
+    Feedback: Poor service.
+
